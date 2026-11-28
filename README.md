@@ -3,7 +3,6 @@
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Estructuras de Datos](https://img.shields.io/badge/Estructuras_de_Datos-Grafos_&_Dijkstra-blue?style=for-the-badge)
-![Estado](https://img.shields.io/badge/Estado-Completado-success?style=for-the-badge)
 
 Aplicación de consola en **C# (.NET)** que modela el mapa de una ciudad como un **grafo dirigido y ponderado**, valida los archivos planos de entrada y calcula la ruta más corta para que un domiciliario recoja y entregue todos los paquetes sin ir en contravía[cite: 1, 2, 4, 5].
 
