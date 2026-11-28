@@ -14,9 +14,9 @@ El código está separado en dos capas principales para mantener limpia la lógi
 
 | Capa | Carpeta | Responsabilidad |
 | :--- | :--- | :--- |
-| 🧠 **Backend** | `Backend/` | Modelo del grafo (`Graph`, `Edge`), lectura y validación de archivos (`CityFile`, `PackageFile`), algoritmo de Dijkstra (`ShortestPaths`), heurística de optimización (`RoutePlanner`) y formateo de salida (`RoutePrinter`)[cite: 10]. |
-| 🖥️ **Frontend** | `Frontend/` | Punto de entrada (`Program.cs`), lectura de argumentos por consola y manejo de errores[cite: 10]. |
-| 📄 **Datos** | Raíz `/` | Archivos planos de prueba (`city.txt`, `packages.txt`, `city_mini.txt`, `packages_mini.txt`)[cite: 10, 17]. |
+|  **Backend** | `Backend/` | Modelo del grafo (`Graph`, `Edge`), lectura y validación de archivos (`CityFile`, `PackageFile`), algoritmo de Dijkstra (`ShortestPaths`), heurística de optimización (`RoutePlanner`) y formateo de salida (`RoutePrinter`)[cite: 10]. |
+|  **Frontend** | `Frontend/` | Punto de entrada (`Program.cs`), lectura de argumentos por consola y manejo de errores[cite: 10]. |
+|  **Datos** | Raíz `/` | Archivos planos de prueba (`city.txt`, `packages.txt`, `city_mini.txt`, `packages_mini.txt`)[cite: 10, 17]. |
 
 ---
 
